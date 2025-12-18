@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤتمر مستقبل التقنية الخضراء 2026</title>
+</head>
+<body>
+
+    <header>
+        <h1>مؤتمر مستقبل التقنية الخضراء (Green Tech Summit 2026)</h1>
+        <p>انضم إلينا لاستكشاف حلول الطاقة المستدامة والابتكار البيئي.</p>
+ <img src="https://ik.imagekit.io/ghuieysqa/IMG_7983.jpeg"width="300"height="300">
+            <video scr="https://youtu.be/oyOQz1dIgTE?si=FdsvrzGZ0xnJztOr" width="300" height="300" preload controls loop> </video>
+        </video>
+    </header>
+
+    <main>
+        
+        <h2>المحاور الرئيسية للمؤتمر</h2>
+        <ul>
+            <li>الطاقة المتجددة وتخزينها</li>
+            <li>الزراعة الذكية والمستدامة</li>
+            <li>اقتصاد الكربون الدائري</li>
+        </ul>
+
+        <h2>جدول الفعاليات (قائمة مرتبة)</h2>
+        <ol>
+            <li>**9:00 صباحاً:** كلمة الافتتاح</li>
+            <li>**10:00 صباحاً:** جلسة نقاش حول المدن الخضراء</li>
+            <li>**1:00 ظهراً:** ورشة عمل حول تدوير النفايات</li>
+        </ol>
+
+        <nav>
+            <h3>روابط سريعة:</h3>
+            <a href="https://schools.madrasati.sa/SchoolSchedule/Schedule/StudentSchedule?SchoolId=B703E2F334E9E21450C9169359A0C561&UId=804D95EAF0D8ACBC4DA25799F5C5C2BD">رابط منصه مدرستي</a> |
+            <a href="https://translate.google.com/translate?u=https://www.eea.europa.eu/en/newsroom/editorial/editorial-caring-for-the-environment&hl=ar&sl=en&tl=ar&client=wa" target="_blank">اهميه النظام البيئي</a>
+        </nav>
+        
+    </main>
+    
+    <hr> <section id="registration-form">
+        <h2>نموذج التسجيل في المؤتمر</h2>
+        <form action="#" method="POST">
+            
+            <fieldset>
+                <legend>بيانات المشترك</legend>
+
+                <div>
+                    <label for="full-name">الاسم الثلاثي:</label>
+                    <input type="text" id="full-name" name="full_name" required>
+                    <br><br>
+                </div>
+
+                <div>
+                    <label for="user-email">البريد الإلكتروني للتواصل:</label>
+                    <input type="email" id="user-email" name="user_email" required>
+                    <br><br>
+                </div>
+
+                <div>
+                    <label>طريقة الحضور المفضلة:</label>
+                    <input type="radio" id="physical" name="attendance" value="physical" required>
+                    <label for="physical">حضور فعلي</label>
+                    <input type="radio" id="virtual" name="attendance" value="virtual">
+                    <label for="virtual">افتراضي (أونلاين)</label>
+                    <br><br>
+                </div>
+
+            </fieldset>
+
+            <div>
+                <label for="notes">ملاحظاتك/أسئلتك:</label>
+                <br>
+                <textarea id="notes" name="notes" rows="6" cols="50" placeholder="اكتب أسئلتك للمنظمين أو أي ملاحظات هامة..."></textarea>
+                <br><br>
+            </div>
+
+            <input type="submit" value="تأكيد التسجيل">
+        </form>
+    </section>
+
+    <footer>
+        <p>للتواصل والاستفسار:mayanhameed73@gmail.com</p>
+    </footer>
+
+</body>
+</html>
